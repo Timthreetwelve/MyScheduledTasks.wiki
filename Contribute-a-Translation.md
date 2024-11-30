@@ -4,6 +4,8 @@
 |English|en-US|n/a|
 |English|en-GB|0.6.0|
 |Spanish|es-ES|0.6.0|
+|Korean|ko-KR|0.7.0|
+|Italian|it-IT|0.7.0|
 |_Your Language_|?|?|
 ***
 
